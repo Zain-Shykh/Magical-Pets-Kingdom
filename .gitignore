@@ -1,0 +1,10 @@
+# Ignore build folders
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Ignore Visual Studio temporary files
+.vs/
+*.user
+*.suo
